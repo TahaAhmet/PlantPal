@@ -1,7 +1,8 @@
 # 🌱 PlantPal
 
 PlantPal is a simple, responsive landing page for a mobile app that
-connects plant lovers around the world.\
+connects plant lovers around the world.
+🔗 **Live Demo:** [PlantPal on GitHub Pages](https://tahaahmet.github.io/PlantPal/)
 The project is built with **HTML**, **CSS**, and **Bootstrap 5**,
 featuring a clean design, animated gradient backgrounds, and responsive
 sections.
@@ -11,18 +12,18 @@ sections.
 ## 📸 Preview
 
 The page highlights: - Hero section with gradient background and
-download buttons\
-- Feature highlights with icons\
-- Testimonial section\
-- Pricing plans\
+download buttons
+- Feature highlights with icons
+- Testimonial section
+- Pricing plans
 - Footer
 
 ------------------------------------------------------------------------
 
 ## 🚀 Technologies Used
 
--   **HTML5**\
--   **CSS3** (custom styles + animations)\
+-   **HTML5**
+-   **CSS3** (custom styles + animations)
 -   **Bootstrap 5.3**
 
 ------------------------------------------------------------------------
@@ -44,10 +45,10 @@ download buttons\
 
 ## ⚡ Features
 
--   🌈 Animated gradient background\
--   📱 Mobile-first responsive layout\
--   ⭐ Feature showcase with icons\
--   💬 Testimonial section\
+-   🌈 Animated gradient background
+-   📱 Mobile-first responsive layout
+-   ⭐ Feature showcase with icons
+-   💬 Testimonial section
 -   💰 Pricing plans with styled cards
 
 ------------------------------------------------------------------------
@@ -72,6 +73,6 @@ download buttons\
 
 ## 💡 Expected Future Improvements
 
--   Add working app download links (App Store / Google Play)\
--   Include more interactive elements (JavaScript)\
+-   Add working app download links (App Store / Google Play)
+-   Include more interactive elements (JavaScript)
 -   Add a contact form and newsletter signup
