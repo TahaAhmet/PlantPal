@@ -57,7 +57,7 @@ download buttons\
 1.  Clone this repository:
 
     ``` bash
-    git clone https://github.com/your-username/plantpal.git
+    git clone https://github.com/TahaAhmet/PlantPal.git
     ```
 
 2.  Navigate to the project folder:
