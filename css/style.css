@@ -1,0 +1,36 @@
+.gradient-background {
+  background: linear-gradient(300deg, #04d3c5, #6ad148, #cc2dd7);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.iphone-picture {
+    width: 60%; 
+    height: auto;
+    border-radius: 11%;
+    border-bottom-left-radius: 0; 
+    border-bottom-right-radius: 0; 
+}
+
+.icon-square {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+}
+
+.profile-img {
+  height: 170px;
+  border-radius: 50%;
+}
